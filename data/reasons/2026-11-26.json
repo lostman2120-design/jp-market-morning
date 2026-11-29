@@ -1,0 +1,296 @@
+{
+ "data_date": "2026-11-26",
+ "generated_at": "2026-11-30T07:00:00+09:00",
+ "market_summary": "日経平均は反発しました。前日の米ハイテク株へのショートカバーを受けてキオクシアなどAI・半導体関連株に買い戻しが入りましたが、エヌビディアの東南アジア向けチップ出荷停止要請の報道で後場は失速しました。一方、ディフェンシブ銘柄の一角からは資金が流出しました（株探・フィスコの記事より）。",
+ "items": [
+  {
+   "code": "4582",
+   "category": "材料",
+   "reason": "BCVで皮下注・自己注射の新剤型の特許を出願したことが材料視され、後場に一時ストップ高。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "シンバイオは後場一時Ｓ高、ＢＣＶで皮下注・自己注射の新剤型の特許出願（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611260820"
+    }
+   ]
+  },
+  {
+   "code": "4586",
+   "category": "需給",
+   "reason": "決算発表後のマネーゲーム的な売買が続いた。",
+   "confidence": "中",
+   "sources": [
+    {
+     "title": "前日に動いた銘柄 part2 AIメカテック、児玉化、トーシンHDなど（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611270031"
+    }
+   ]
+  },
+  {
+   "code": "4222",
+   "category": "需給",
+   "reason": "低PBRの自動車部品株として、戻り売り一巡後に業績再評価の買いが入り物色人気化。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "児玉化が物色人気、低ＰＢＲ自部品株で戻り売り需要一巡後に業績再評価の買い加勢（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611260466"
+    },
+    {
+     "title": "前日に動いた銘柄 part2 AIメカテック、児玉化、トーシンHDなど（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611270031"
+    }
+   ]
+  },
+  {
+   "code": "6787",
+   "category": "市況",
+   "reason": "AI関連株が全般にリバウンドした流れに乗った。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "前日に動いた銘柄 part1メディアドゥ、メイコー、キオクシアHDなど（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611270029"
+    }
+   ]
+  },
+  {
+   "code": "6227",
+   "category": "材料",
+   "reason": "海外半導体メーカーからの大口受注を好感し、前日のストップ安から急反発。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "ＡＩメカが一時１３％超高、大口受注を好感して前日Ｓ安から急反発（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611260339"
+    },
+    {
+     "title": "前日に動いた銘柄 part2 AIメカテック、児玉化、トーシンHDなど（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611270031"
+    }
+   ]
+  },
+  {
+   "code": "285A",
+   "category": "材料",
+   "reason": "子会社からの多額の配当金受領で株主還元強化の思惑が加わり、一時ストップ高。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "前日に動いた銘柄 part1メディアドゥ、メイコー、キオクシアHDなど（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611270029"
+    },
+    {
+     "title": "明日の株式相場に向けて＝非ＡＩ株が牽引する年末ラリーの現実味（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611261096"
+    }
+   ]
+  },
+  {
+   "code": "6727",
+   "category": "材料",
+   "reason": "MBOに伴うTOB価格へのサヤ寄せが続いた。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "前日に動いた銘柄 part1メディアドゥ、メイコー、キオクシアHDなど（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611270029"
+    }
+   ]
+  },
+  {
+   "code": "3923",
+   "category": "材料",
+   "reason": "利益率上昇や株主還元強化が評価され、国内証券が目標株価を引き上げた。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "ラクス---大幅続伸、利益率上昇や株主還元強化評価で国内証券が目標株価を引き上げ（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611260785"
+    },
+    {
+     "title": "前日に動いた銘柄 part2 AIメカテック、児玉化、トーシンHDなど（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611270031"
+    }
+   ]
+  },
+  {
+   "code": "4022",
+   "category": "市況",
+   "reason": "半導体株のリバウンドの流れに乗った。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "前日に動いた銘柄 part1メディアドゥ、メイコー、キオクシアHDなど（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611270029"
+    }
+   ]
+  },
+  {
+   "code": "9984",
+   "category": "市況",
+   "reason": "米アンソロピックの反発を受け、AI関連株のショートカバーが加速。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "ソフトバンクＧが切り返し急、米アンソロピック反発しＡＩ関連株のショートカバー加速（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611260490"
+    },
+    {
+     "title": "前日に動いた銘柄 part1メディアドゥ、メイコー、キオクシアHDなど（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611270029"
+    }
+   ]
+  },
+  {
+   "code": "2267",
+   "category": "材料",
+   "reason": "10月の国内乳製品販売数量が前年割れとなり、販売動向がマイナス視された。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "ヤクルトは反落、１０月の国内乳製品販売数量は７．４％減で前年割れ続く（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611260484"
+    },
+    {
+     "title": "前日に動いた銘柄 part2 AIメカテック、児玉化、トーシンHDなど（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611270031"
+    }
+   ]
+  },
+  {
+   "code": "4598",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "4478",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "4165",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "7826",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "8237",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "2160",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "3399",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "338A",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "1801",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "4597",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "6315",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "1893",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "6753",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "7173",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "7747",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "2607",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "9201",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "2579",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "9202",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  }
+ ]
+}
