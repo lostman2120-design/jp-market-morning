@@ -1,0 +1,296 @@
+{
+ "data_date": "2026-11-27",
+ "generated_at": "2026-12-01T07:00:00+09:00",
+ "market_summary": "日経平均は大幅続伸しました。キオクシアやアドバンテスト、ソフトバンクグループなど主力のAI・半導体関連株に見直し買いが入り、全体相場を押し上げました。一方、AI関連への資金シフトや11月末の配当権利落ちを受けて、一部の内需・ディフェンシブ株には売りが出ました（株探・フィスコの記事より）。",
+ "items": [
+  {
+   "code": "6855",
+   "category": "材料",
+   "reason": "エフィッシモによる保有割合の増加が引き続き材料視され、続伸。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "電子材料は続伸、エフィッシモの保有割合増加（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611270199"
+    },
+    {
+     "title": "前日に動いた銘柄 part2日本電子材料、Jフロンティア、インターネットイニシアティブなど（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611280074"
+    }
+   ]
+  },
+  {
+   "code": "3237",
+   "category": "材料",
+   "reason": "GPUサーバーの大口受注獲得を発表し、後場に急伸。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "イントランスは後場急伸、ＧＰＵサーバー５億２０００万円分の大口受注獲得（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611270733"
+    },
+    {
+     "title": "前日に動いた銘柄 part1テラドローン、メイコー、日本マイクロニクスなど（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611280071"
+    }
+   ]
+  },
+  {
+   "code": "7721",
+   "category": "材料",
+   "reason": "業績上方修正を受け、国内証券が買い推奨を継続。防衛関連の強い動きも追い風に大幅反発。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "東京計器---大幅反発、国内証券では業績上方修正で買い推奨を継続（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611270737"
+    },
+    {
+     "title": "前日に動いた銘柄 part1テラドローン、メイコー、日本マイクロニクスなど（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611280071"
+    }
+   ]
+  },
+  {
+   "code": "6526",
+   "category": "市況",
+   "reason": "米ナスダック先物の大幅高で半導体関連株への選好姿勢が強まり、続急伸。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "ソシオネクスは続急伸、米ナスダック先物大幅高で半導体関連株への選好姿勢強まる（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611270721"
+    },
+    {
+     "title": "前日に動いた銘柄 part1テラドローン、メイコー、日本マイクロニクスなど（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611280071"
+    }
+   ]
+  },
+  {
+   "code": "6871",
+   "category": "市況",
+   "reason": "半導体関連株が総じて堅調に推移した。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "前日に動いた銘柄 part1テラドローン、メイコー、日本マイクロニクスなど（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611280071"
+    }
+   ]
+  },
+  {
+   "code": "6787",
+   "category": "市況",
+   "reason": "AI・半導体関連の堅調な流れで、リバウンドが続いた。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "前日に動いた銘柄 part1テラドローン、メイコー、日本マイクロニクスなど（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611280071"
+    }
+   ]
+  },
+  {
+   "code": "3774",
+   "category": "材料",
+   "reason": "エヌビディアの東南アジア向けチップ出荷停止による影響などが懸念され、大幅反落。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "ＩＩＪ---大幅反落、エヌビディアの東南アジア向け出荷停止の影響などを懸念（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611270423"
+    },
+    {
+     "title": "前日に動いた銘柄 part2日本電子材料、Jフロンティア、インターネットイニシアティブなど（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611280074"
+    }
+   ]
+  },
+  {
+   "code": "3038",
+   "category": "材料",
+   "reason": "10月の月次発表後、売りが優勢となる流れが続いた。",
+   "confidence": "中",
+   "sources": [
+    {
+     "title": "前日に動いた銘柄 part2日本電子材料、Jフロンティア、インターネットイニシアティブなど（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611280074"
+    }
+   ]
+  },
+  {
+   "code": "8923",
+   "category": "需給",
+   "reason": "配当の権利落ちで手仕舞い売りが優勢となった。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "前日に動いた銘柄 part2日本電子材料、Jフロンティア、インターネットイニシアティブなど（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611280074"
+    }
+   ]
+  },
+  {
+   "code": "6098",
+   "category": "市況",
+   "reason": "AI・半導体株への資金シフトの影響を受けた。",
+   "confidence": "中",
+   "sources": [
+    {
+     "title": "前日に動いた銘柄 part2日本電子材料、Jフロンティア、インターネットイニシアティブなど（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611280074"
+    }
+   ]
+  },
+  {
+   "code": "3088",
+   "category": "材料",
+   "reason": "国内大手証券が投資評価を引き下げ、3日ぶりに反落。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "マツキヨココは３日ぶり反落、国内大手証券は投資評価「２」に引き下げ（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611270418"
+    },
+    {
+     "title": "前日に動いた銘柄 part2日本電子材料、Jフロンティア、インターネットイニシアティブなど（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202611280074"
+    }
+   ]
+  },
+  {
+   "code": "6721",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "7826",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "6834",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "186A",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "6777",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "485A",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "4047",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "8918",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "6508",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "4586",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "3046",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "8113",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "4483",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "4582",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "3097",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "9697",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "9042",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "2801",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "7581",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  }
+ ]
+}
