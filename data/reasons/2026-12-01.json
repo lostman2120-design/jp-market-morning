@@ -1,0 +1,246 @@
+{
+ "data_date": "2026-12-01",
+ "generated_at": "2026-12-02T07:00:00+09:00",
+ "market_summary": "当日の市況全体を裏付ける記事は確認できなかったため、個別銘柄で材料を確認できたもののみ記載しています。",
+ "items": [
+  {
+   "code": "3905",
+   "category": "材料",
+   "reason": "香港のオアシスが保有するネオクラウド銘柄として、モメンタム指向の資金が流入しストップ高。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "データセクがＳ高カイ気配に張り付く、香港オアシス保有のネオクラウドにモメンタム指向の資金流入（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612010801"
+    },
+    {
+     "title": "本日の【ストップ高／ストップ安】 引け (12月1日)（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612010854"
+    }
+   ]
+  },
+  {
+   "code": "3237",
+   "category": "材料",
+   "reason": "GPUサーバーの受注金額が累計で積み上がったことが材料視され、後場に動意。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "イントランスが後場動意、ＧＰＵサーバー受注金額が累計２２億４０００万円に上る（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612010628"
+    }
+   ]
+  },
+  {
+   "code": "3858",
+   "category": "材料",
+   "reason": "不正アクセス対応の関連有力企業として見直す動きが出て、切り返し。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "ユビキタスＡＩが切り返し急、不正アクセス対応の関連有力企業として見直す動き（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612010370"
+    }
+   ]
+  },
+  {
+   "code": "3042",
+   "category": "材料",
+   "reason": "サイバーセキュリティ関連として買われ、一時ストップ高。",
+   "confidence": "中",
+   "sources": [
+    {
+     "title": "本日の【ストップ高／ストップ安】 引け (12月1日)（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612010854"
+    }
+   ]
+  },
+  {
+   "code": "4369",
+   "category": "決算",
+   "reason": "決算で通期業績見通しを据え置き、サプライズに乏しく出尽くし感が先行して大幅反落。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "トリケミカルが大幅安で４日ぶり反落、２７年１月期業績見通し維持で物足りなさ（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612010613"
+    }
+   ]
+  },
+  {
+   "code": "4586",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "4582",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "4888",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "2160",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "4258",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "6946",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "3449",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "338A",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "281A",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "290A",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "6674",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "6072",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "4967",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "593A",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "4443",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "3923",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "6227",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "6890",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "7806",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "3994",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "6238",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "2492",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "3046",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "6794",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "1515",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  }
+ ]
+}
