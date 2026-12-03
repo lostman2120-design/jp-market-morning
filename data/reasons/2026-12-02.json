@@ -1,0 +1,270 @@
+{
+ "data_date": "2026-12-02",
+ "generated_at": "2026-12-04T07:00:00+09:00",
+ "market_summary": "指数全体の大引け記事は確認できませんでした。個別では、AI関連株のリバウンドが続いた一方、不動産セクターが下落率トップとなり、日産自動車やマツダなど自動車株の一角やディフェンシブ株からは資金が流出しました（株探・フィスコの記事より）。",
+ "items": [
+  {
+   "code": "265A",
+   "category": "需給",
+   "reason": "人工知能関連として前日までの連続ストップ高の流れが続き、ストップ高。",
+   "confidence": "中",
+   "sources": [
+    {
+     "title": "本日の【ストップ高／ストップ安】 引け (12月2日)（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612020892"
+    }
+   ]
+  },
+  {
+   "code": "278A",
+   "category": "需給",
+   "reason": "ドローン関連として買われ、一時ストップ高。",
+   "confidence": "中",
+   "sources": [
+    {
+     "title": "本日の【ストップ高／ストップ安】 引け (12月2日)（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612020892"
+    }
+   ]
+  },
+  {
+   "code": "141A",
+   "category": "業績修正",
+   "reason": "今期の純利益予想を上方修正し、期末配当予想の増額と中計目標の引き上げも発表。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "トライアルは３日ぶり急反発、期末一括配当予想を３円増額修正し中計目標も引き上げ（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612020476"
+    },
+    {
+     "title": "前日に動いた銘柄 part2セイファート、トライアル、THECOOなど（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612030120"
+    }
+   ]
+  },
+  {
+   "code": "8876",
+   "category": "材料",
+   "reason": "米ダルトンによる株式の大量保有が明らかになり、思惑から4連騰。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "リログループが４連騰、米ダルトンが５．０５％の株式保有で思惑（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612020376"
+    }
+   ]
+  },
+  {
+   "code": "6507",
+   "category": "決算",
+   "reason": "好業績と株主還元が見直され、プライム市場の値上がり率トップに急騰。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "シンフォニアが急騰でプライム値上がり率トップに、好業績と株主還元で見直し買い（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612020542"
+    }
+   ]
+  },
+  {
+   "code": "2593",
+   "category": "業績修正",
+   "reason": "1日引け後に今期業績予想と配当予想を上方修正し、続伸。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "伊藤園が続伸、２７年４月期業績予想及び配当予想を上方修正（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612020315"
+    }
+   ]
+  },
+  {
+   "code": "7201",
+   "category": "市況",
+   "reason": "円安進行でも自動車株への買い意欲は限られ、米国の新車販売動向なども警戒されて大幅続落。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "日産自が大幅続落、１ドル＝１６０円台後半まで円安進行も自動車株への買い意欲限られる（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612020479"
+    },
+    {
+     "title": "前日に動いた銘柄 part2セイファート、トライアル、THECOOなど（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612030120"
+    }
+   ]
+  },
+  {
+   "code": "2492",
+   "category": "需給",
+   "reason": "目先の上値到達感から換金売りが優勢となった可能性。",
+   "confidence": "中",
+   "sources": [
+    {
+     "title": "前日に動いた銘柄 part2セイファート、トライアル、THECOOなど（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612030120"
+    }
+   ]
+  },
+  {
+   "code": "7261",
+   "category": "材料",
+   "reason": "11月の米国販売などがマイナス視された可能性。",
+   "confidence": "中",
+   "sources": [
+    {
+     "title": "前日に動いた銘柄 part2セイファート、トライアル、THECOOなど（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612030120"
+    }
+   ]
+  },
+  {
+   "code": "446A",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "3624",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "319A",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "4475",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "581A",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "2160",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "6523",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "4222",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "338A",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "4586",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "5985",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "4888",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "6227",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "7389",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "4597",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "6278",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "4980",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "1515",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "5706",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "4755",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "6432",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  }
+ ]
+}
