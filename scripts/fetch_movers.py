@@ -148,22 +148,33 @@ def download_frames(tickers: list[str]) -> dict[str, pd.DataFrame]:
     return frames
 
 
-def fetch_indices() -> list[dict]:
+def fetch_index_histories() -> dict[str, pd.Series]:
+    """指数・為替の終値系列 {symbol: Series(index=date)} を取得する。"""
     import yfinance as yf
 
+    out: dict[str, pd.Series] = {}
+    for _name, sym in INDICES:
+        try:
+            h = yf.Ticker(sym).history(period="10d", interval="1d", auto_adjust=False)
+            c = h["Close"].dropna()
+            c.index = [pd.Timestamp(x).date() for x in c.index]
+            out[sym] = c
+        except Exception as e:  # noqa: BLE001
+            print(f"index {sym} failed: {e!r}", file=sys.stderr)
+    return out
+
+
+def indices_as_of(histories: dict[str, pd.Series], as_of) -> list[dict]:
+    """as_of 日付以前の直近2本の終値から指数の値と騰落率を作る（純粋計算）。"""
     out = []
     for name, sym in INDICES:
         item = {"name": name, "symbol": sym, "close": None, "change_pct": None}
-        try:
-            h = yf.Ticker(sym).history(period="7d", interval="1d", auto_adjust=False)
-            if sym.startswith("^N") and now_jst().hour < 16:  # 日本の指数は場中の当日足を除外
-                h = h[[pd.Timestamp(x).date() < now_jst().date() for x in h.index]]
-            c = h["Close"].dropna()
+        c = histories.get(sym)
+        if c is not None:
+            c = c[[d <= as_of for d in c.index]]
             if len(c) >= 2:
                 item["close"] = round(float(c.iloc[-1]), 2)
                 item["change_pct"] = round((float(c.iloc[-1]) / float(c.iloc[-2]) - 1) * 100, 2)
-        except Exception as e:  # noqa: BLE001
-            print(f"index {sym} failed: {e!r}", file=sys.stderr)
         out.append(item)
     return out
 
@@ -258,6 +269,45 @@ def is_new_trading_day(data_date: str, latest_path: Path) -> bool:
         return True
 
 
+def trading_dates(frames: dict[str, pd.DataFrame], min_share: float = 0.5) -> list:
+    """多数の銘柄に足がある日付（=取引日）を昇順で返す。"""
+    counts: Counter = Counter()
+    for df in frames.values():
+        if df is None or df.empty or "Close" not in df:
+            continue
+        for x in df.dropna(subset=["Close"]).index:
+            counts[pd.Timestamp(x).date()] += 1
+    if not counts:
+        return []
+    peak = max(counts.values())
+    return sorted(d for d, n in counts.items() if n >= peak * min_share)
+
+
+def truncate_frames(frames: dict[str, pd.DataFrame], as_of) -> dict[str, pd.DataFrame]:
+    """各銘柄の足を as_of 日付以前に切り詰める。"""
+    out = {}
+    for t, df in frames.items():
+        if df is None or df.empty:
+            continue
+        out[t] = df[[pd.Timestamp(x).date() <= as_of for x in df.index]]
+    return out
+
+
+def dates_to_write(frames: dict[str, pd.DataFrame], last_saved: str | None) -> list:
+    """未保存の取引日をすべて返す（古い順）。
+
+    実行が遅れて当日分まで取れた場合でも、取りこぼした前営業日を飛ばさない。
+    初回（last_saved なし）は最新の1日だけ。
+    """
+    days = trading_dates(frames)
+    if not days:
+        return []
+    if not last_saved:
+        return [days[-1]]
+    last = pd.Timestamp(last_saved).date()
+    return [d for d in days if d > last]
+
+
 def assemble(result: dict, indices: list[dict]) -> dict:
     return {
         "data_date": result["data_date"],
@@ -282,18 +332,32 @@ def main() -> int:
         print(f"ERROR: データ取得が {got} 銘柄のみ（<{MIN_TICKERS_OK}）。データソース異常の可能性。", file=sys.stderr)
         return 1
     frames = drop_incomplete_today(frames, now_jst())
-    result = compute_movers(frames, universe)
-    if result is None:
+    latest = DATA_DIR / "latest.json"
+    last_saved = None
+    if latest.exists():
+        try:
+            last_saved = load_json(latest).get("data_date")
+        except Exception:  # noqa: BLE001
+            last_saved = None
+    targets = dates_to_write(frames, last_saved)
+    if not targets:
+        print(f"no new trading day (latest saved: {last_saved})")
+        return 0
+    histories = fetch_index_histories()
+    written = None
+    for d in targets:
+        result = compute_movers(truncate_frames(frames, d), universe)
+        if result is None or result["data_date"] != d.isoformat():
+            print(f"skip {d}: usable data not found", file=sys.stderr)
+            continue
+        doc = assemble(result, indices_as_of(histories, d))
+        save_json(DATA_DIR / "movers" / f"{doc['data_date']}.json", doc)
+        written = doc
+        print(f"wrote data for {doc['data_date']}: gainers={len(doc['gainers'])} losers={len(doc['losers'])}")
+    if written is None:
         print("ERROR: no usable data", file=sys.stderr)
         return 1
-    latest = DATA_DIR / "latest.json"
-    if not is_new_trading_day(result["data_date"], latest):
-        print("no new trading day")
-        return 0
-    doc = assemble(result, fetch_indices())
-    save_json(DATA_DIR / "movers" / f"{doc['data_date']}.json", doc)
-    save_json(latest, doc)
-    print(f"wrote data for {doc['data_date']}: gainers={len(doc['gainers'])} losers={len(doc['losers'])}")
+    save_json(latest, written)
     return 0
 
 

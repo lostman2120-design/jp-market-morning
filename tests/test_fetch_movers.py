@@ -104,3 +104,42 @@ def test_drop_incomplete_today():
     assert len(fm.drop_incomplete_today(frames, morning)["7203.T"]) == 1
     evening = dt.datetime(2026, 11, 4, 17, 0, tzinfo=jst)
     assert len(fm.drop_incomplete_today(frames, evening)["7203.T"]) == 2
+
+
+def _frames_3days():
+    idx = pd.to_datetime(["2026-12-01", "2026-12-02", "2026-12-03"])
+    return {f"{c}.T": pd.DataFrame({"Close": [100.0, 110.0, 99.0], "Volume": [1e8] * 3}, index=idx)
+            for c in ["1001", "1002", "1003"]}
+
+
+def test_dates_to_write_backfills_skipped_day():
+    import datetime as dt
+    frames = _frames_3days()
+    # 12/1 まで保存済みで、遅延実行で 12/3 まで取れた → 12/2 も飛ばさない
+    assert fm.dates_to_write(frames, "2026-12-01") == [dt.date(2026, 12, 2), dt.date(2026, 12, 3)]
+    assert fm.dates_to_write(frames, "2026-12-03") == []
+    assert fm.dates_to_write(frames, None) == [dt.date(2026, 12, 3)]
+
+
+def test_truncate_frames_and_compute_past_day():
+    import datetime as dt
+    frames = fm.truncate_frames(_frames_3days(), dt.date(2026, 12, 2))
+    res = fm.compute_movers(frames, UNI, min_turnover=0)
+    assert res["data_date"] == "2026-12-02"
+    assert res["gainers"][0]["change_pct"] == 10.0
+
+
+def test_trading_dates_ignores_sparse_day():
+    import datetime as dt
+    frames = _frames_3days()
+    frames["1004.T"] = pd.DataFrame({"Close": [1.0], "Volume": [1]}, index=pd.to_datetime(["2026-12-04"]))
+    assert dt.date(2026, 12, 4) not in fm.trading_dates(frames)
+
+
+def test_indices_as_of():
+    import datetime as dt
+    s = pd.Series([100.0, 110.0, 121.0], index=[dt.date(2026, 12, 1), dt.date(2026, 12, 2), dt.date(2026, 12, 3)])
+    out = fm.indices_as_of({"^N225": s}, dt.date(2026, 12, 2))
+    n = [i for i in out if i["symbol"] == "^N225"][0]
+    assert n["close"] == 110.0 and n["change_pct"] == 10.0
+    assert [i for i in out if i["symbol"] == "^GSPC"][0]["close"] is None
