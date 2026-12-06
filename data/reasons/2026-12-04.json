@@ -1,0 +1,292 @@
+{
+ "data_date": "2026-12-04",
+ "generated_at": "2026-12-07T08:00:00+09:00",
+ "market_summary": "米国家安全保障局がAIによる暗号解読リスクへの対応を呼びかけたことを受け、サイバーセキュリティ関連株や耐量子暗号関連株が一斉に物色されました。一方、ビットコインの大幅下落で仮想通貨関連株が売られ、米セールスフォースの株価下落を受けてSaaS関連にも売りが出ました（株探・フィスコの記事より）。",
+ "items": [
+  {
+   "code": "4260",
+   "category": "需給",
+   "reason": "人工知能関連として買われ、ストップ高。",
+   "confidence": "中",
+   "sources": [
+    {
+     "title": "本日の【ストップ高／ストップ安】 引け (12月4日)（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612041082"
+    }
+   ]
+  },
+  {
+   "code": "4498",
+   "category": "材料",
+   "reason": "米国家安全保障局がAIによる暗号解読リスクへの対応を呼びかけ、サイバーセキュリティ関連株が物色されストップ高。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "アズジェントがＳ高、米当局が暗号解読リスク警告しサイバーセキュリティー関連が物色人気化（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612040541"
+    },
+    {
+     "title": "本日の【ストップ高／ストップ安】 引け (12月4日)（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612041082"
+    }
+   ]
+  },
+  {
+   "code": "3788",
+   "category": "材料",
+   "reason": "耐量子暗号関連として関心が集まったほか、配当性向などを目安とする株主還元方針と増配を発表。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "前日に動いた銘柄 part1富士通、GMOグローバルサイン・ホールディングス、大塚商会など（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612050104"
+    },
+    {
+     "title": "GMO-GS---配当性向65%以上またはDOE4%を目安とする株主還元方針、2026年12月期は年間74.35円へ増配（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612040965"
+    }
+   ]
+  },
+  {
+   "code": "3697",
+   "category": "材料",
+   "reason": "ゲーム向けAIテストソリューションの提供開始を発表し、買いが先行。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "ＳＨＩＦＴに買い先行、ゲーム向けＡＩテストソリューションの提供開始（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612040338"
+    },
+    {
+     "title": "前日に動いた銘柄 part1富士通、GMOグローバルサイン・ホールディングス、大塚商会など（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612050104"
+    }
+   ]
+  },
+  {
+   "code": "4768",
+   "category": "材料",
+   "reason": "証券会社が目標株価を引き上げた。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "前日に動いた銘柄 part1富士通、GMOグローバルサイン・ホールディングス、大塚商会など（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612050104"
+    }
+   ]
+  },
+  {
+   "code": "338A",
+   "category": "材料",
+   "reason": "米国家安全保障局がAIによる暗号解読リスクへの対応を呼びかけ、サイバーセキュリティ関連株が一斉に物色され一時ストップ高。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "アズジェントがＳ高、米当局が暗号解読リスク警告しサイバーセキュリティー関連が物色人気化（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612040541"
+    },
+    {
+     "title": "本日の【ストップ高／ストップ安】 引け (12月4日)（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612041082"
+    }
+   ]
+  },
+  {
+   "code": "446A",
+   "category": "需給",
+   "reason": "10月高値の奪回を意識した買いが入った。",
+   "confidence": "中",
+   "sources": [
+    {
+     "title": "前日に動いた銘柄 part1富士通、GMOグローバルサイン・ホールディングス、大塚商会など（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612050104"
+    }
+   ]
+  },
+  {
+   "code": "3042",
+   "category": "材料",
+   "reason": "米国家安全保障局がAIによる暗号解読リスクへの対応を呼びかけ、サイバーセキュリティ関連株が一斉に物色され一時ストップ高。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "アズジェントがＳ高、米当局が暗号解読リスク警告しサイバーセキュリティー関連が物色人気化（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612040541"
+    },
+    {
+     "title": "本日の【ストップ高／ストップ安】 引け (12月4日)（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612041082"
+    }
+   ]
+  },
+  {
+   "code": "6787",
+   "category": "需給",
+   "reason": "急ピッチのリバウンドに一服感が出て売られた。",
+   "confidence": "中",
+   "sources": [
+    {
+     "title": "前日に動いた銘柄 part1富士通、GMOグローバルサイン・ホールディングス、大塚商会など（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612050104"
+    }
+   ]
+  },
+  {
+   "code": "3350",
+   "category": "市況",
+   "reason": "ビットコイン価格の大幅下落を受け、仮想通貨関連株が売られた。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "メタプラなど仮想通貨関連株は売られる、ビットコインが一時１４％下落で（株探）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612040354"
+    }
+   ]
+  },
+  {
+   "code": "3110",
+   "category": "材料",
+   "reason": "証券会社が目標株価を引き下げた。",
+   "confidence": "高",
+   "sources": [
+    {
+     "title": "前日に動いた銘柄 part2アクリート、楽天銀行、日東紡績など（株探/フィスコ）",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612050110"
+    }
+   ]
+  },
+  {
+   "code": "4598",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "6597",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "3762",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "4493",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "4258",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "6521",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "2326",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "6058",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "6525",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "278A",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "319A",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "8050",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "3436",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "4004",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "5706",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "4582",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "6324",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "7806",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  },
+  {
+   "code": "6323",
+   "category": "不明",
+   "reason": "材料不明（需給・連想買い等の可能性）",
+   "confidence": "低",
+   "sources": []
+  }
+ ]
+}
