@@ -1,7 +1,7 @@
 name: morning
 on:
   schedule:
-    - cron: "0 21 * * 0-4"   # 06:00 JST 月〜金
+    - cron: "7 21 * * 0-4"   # 06:07 JST 月〜金（毎時0分の混雑による遅延を避けるため7分にずらす）
   workflow_dispatch:
   push:
     branches: [main]
