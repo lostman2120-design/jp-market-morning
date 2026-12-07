@@ -1,7 +1,8 @@
 name: fallback
 on:
-  schedule:
-    - cron: "30 22 * * 0-4"   # 07:30 JST 月〜金
+  # 運用停止中（2026-12-07）: 再開するときは以下のコメントを外す
+  # schedule:
+  #   - cron: "30 22 * * 0-4"   # 07:30 JST 月〜金
   workflow_dispatch:
 concurrency:
   group: jpmm
